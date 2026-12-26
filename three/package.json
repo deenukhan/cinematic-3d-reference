@@ -1,0 +1,8 @@
+{
+  "name": "cinematic-3d-reference-three",
+  "private": true,
+  "type": "module",
+  "description": "Three.js engine of the cinematic-3d-reference skill",
+  "engines": { "node": ">=18" },
+  "dependencies": { "three": "0.187.0", "puppeteer-core": "26.1.0", "mediabunny": "1.66.7" }
+}
